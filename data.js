@@ -1,11 +1,11 @@
-// Edit this file to update the site. No component changes needed.
+
 export const profile = {
   name: "Uchechukwu",
-  email: "you@example.com", // TODO: replace
+  email: "martinsopia410@gmail.com",
   github: "https://github.com/BlordYee",
-  linkedin: "", // TODO: add your LinkedIn URL
+  linkedin: "https://www.linkedin.com/in/martins-opia-90158430b",
   location: "Nigeria",
-  education: "B.Sc. (add your degree and university)", // TODO
+  education: "BSc Software Engineering",
 };
 
 export const projects = [
@@ -13,7 +13,7 @@ export const projects = [
     title: "CineSnap",
     featured: true,
     blurb:
-      "Upload a screenshot from a film or show and CineSnap tells you what it is. A React and Vite interface sends the image to the Claude vision API and returns the title.",
+      "An AI-powered film identification application concept that uses image recognition to identify movies and television shows.",
     stack: ["React", "Vite", "Claude API"],
     live: "",
     repo: "",
@@ -21,15 +21,15 @@ export const projects = [
   {
     title: "Endless Road",
     blurb:
-      "A mobile role-playing game with a character creator and an endless run of missions.",
+      "A mobile role-playing game concept featuring character customization and an ongoing mission-based gameplay experience.",
     stack: ["JavaScript", "Mobile"],
     live: "",
     repo: "",
   },
   {
-    title: "This portfolio",
+    title: "Uchechukwu Portfolio",
     blurb:
-      "A dark, typographic portfolio built with React, Tailwind CSS v4 and Motion, hosted on Firebase.",
+      "A personal portfolio showcasing my software engineering journey, projects and technical capabilities.",
     stack: ["React", "Tailwind CSS", "Motion", "Firebase"],
     live: "",
     repo: "https://github.com/BlordYee/uchechukwu-portfolio",
@@ -37,7 +37,22 @@ export const projects = [
 ];
 
 export const skills = {
-  Frontend: ["React", "JavaScript", "Tailwind CSS", "Motion"],
-  Tooling: ["Vite", "Git and GitHub", "Firebase Hosting"],
-  Practice: ["Responsive layouts", "Accessibility basics", "API integration"],
+  Frontend: [
+    "JavaScript",
+    "React",
+    "HTML",
+    "CSS",
+    "Tailwind CSS",
+  ],
+  Backend: [
+    "Node.js",
+    "Python",
+    "REST APIs",
+  ],
+  Tooling: [
+    "Git and GitHub",
+    "Vite",
+    "Firebase",
+    "AI-assisted development",
+  ],
 };
