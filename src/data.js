@@ -1,58 +1,63 @@
-
 export const profile = {
-  name: "Uchechukwu",
+  name: "Martins Opia",
+  title: "Junior Software Engineer",
   email: "martinsopia410@gmail.com",
   github: "https://github.com/BlordYee",
   linkedin: "https://www.linkedin.com/in/martins-opia-90158430b",
   location: "Nigeria",
-  education: "BSc Software Engineering",
+  degree: "B.Sc. Software Engineering",
+  institution: "Southern Delta University",
 };
 
 export const projects = [
   {
-    title: "CineSnap",
+    title: "TechBridge Task Management",
     featured: true,
     blurb:
-      "An AI-powered film identification application concept that uses image recognition to identify movies and television shows.",
+      "A task management project with REST API functionality and a dashboard that fetches and displays data from the API.",
+    stack: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js"],
+    live: "https://techbridge-task-1.vercel.app/",
+    repo: "https://github.com/BlordYee/techbridge-task-1",
+  },
+  {
+    title: "Yusic",
+    blurb:
+      "A music-recognition prototype built as a React front end. It explores the interface and flow, and is not a production recognition service.",
+    stack: ["React", "Vite", "Tailwind CSS"],
+    repo: "https://github.com/BlordYee/Yusic-app",
+  },
+  {
+    title: "Chicken Republic website concept",
+    blurb:
+      "An independent website concept exploring layout and styling for a fast-food brand. It is a design exercise, not an official Chicken Republic product.",
+    stack: ["HTML", "CSS", "JavaScript"],
+    repo: "https://github.com/BlordYee/Chicken-Republic-",
+  },
+];
+
+export const concepts = [
+  {
+    title: "CineSnap",
+    status: "Concept",
+    blurb:
+      "An AI-assisted film-identification idea: upload a screenshot and get the title back, using React, Vite and the Claude API.",
     stack: ["React", "Vite", "Claude API"],
-    live: "",
-    repo: "",
   },
   {
     title: "Endless Road",
+    status: "Concept",
     blurb:
-      "A mobile role-playing game concept featuring character customization and an ongoing mission-based gameplay experience.",
-    stack: ["JavaScript", "Mobile"],
-    live: "",
-    repo: "",
-  },
-  {
-    title: "Uchechukwu Portfolio",
-    blurb:
-      "A personal portfolio showcasing my software engineering journey, projects and technical capabilities.",
-    stack: ["React", "Tailwind CSS", "Motion", "Firebase"],
-    live: "",
-    repo: "https://github.com/BlordYee/uchechukwu-portfolio",
+      "An endless-loop mobile RPG idea with a character creator and a continuous run of missions, planned in JavaScript.",
+    stack: ["JavaScript"],
   },
 ];
 
 export const skills = {
-  Frontend: [
-    "JavaScript",
-    "React",
-    "HTML",
-    "CSS",
-    "Tailwind CSS",
-  ],
-  Backend: [
-    "Node.js",
-    "Python",
-    "REST APIs",
-  ],
-  Tooling: [
-    "Git and GitHub",
-    "Vite",
-    "Firebase",
-    "AI-assisted development",
-  ],
+  used: {
+    Languages: ["JavaScript", "HTML", "CSS"],
+    Frontend: ["React", "Vite", "Tailwind CSS"],
+    Backend: ["Node.js", "Express.js", "REST APIs"],
+    Tools: ["Git and GitHub"],
+  },
+  developing: ["Python", "Firebase Hosting"],
 };
